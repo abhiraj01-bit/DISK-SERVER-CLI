@@ -1,0 +1,45 @@
+[
+  {
+    "id": "util-high-hyst",
+    "type": "utilization_pct",
+    "threshold": 80,
+    "mode": "hysteresis",
+    "recovery_threshold": 75,
+    "severity": "warning",
+    "description": "High disk space utilization with hysteresis recovery"
+  },
+  {
+    "id": "util-critical",
+    "type": "utilization_pct",
+    "threshold": 90,
+    "mode": "first_trigger",
+    "severity": "critical",
+    "description": "Critical disk capacity threshold"
+  },
+  {
+    "id": "growth-spike",
+    "type": "daily_growth_gb",
+    "threshold": 100,
+    "mode": "first_trigger",
+    "streak_days": 2,
+    "severity": "warning",
+    "description": "Sustained rapid daily storage growth (>= 2 days)"
+  },
+  {
+    "id": "runway-critical",
+    "type": "days_to_full",
+    "threshold": 7,
+    "mode": "always",
+    "severity": "critical",
+    "description": "Disk projected to fill within 7 days"
+  },
+  {
+    "id": "inode-skew",
+    "type": "inode_divergence",
+    "threshold": 35,
+    "mode": "first_trigger",
+    "severity": "warning",
+    "description": "Inode usage significantly outpacing block usage"
+  }
+]
+

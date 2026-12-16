@@ -1,0 +1,6 @@
+﻿[
+  {"id": "disk-high-hyst", "type": "utilization_pct", "threshold": 80, "mode": "hysteresis", "recovery_threshold": 75},
+  {"id": "growth-spike", "type": "daily_growth_gb", "threshold": 10, "mode": "first_trigger"},
+  {"id": "runway-low", "type": "days_to_full", "threshold": 5},
+  {"id": "inode-skew", "type": "inode_divergence", "threshold": 30}
+]

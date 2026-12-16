@@ -1,0 +1,339 @@
+/* Industrial Graphite Infrastructure Monitoring Theme */
+
+Screen {
+    background: #202321;
+    color: #E8E8DF;
+}
+
+Header {
+    background: #292D2A;
+    color: #E8E8DF;
+    border-bottom: solid #414640;
+}
+
+HeaderTitle {
+    color: #E8E8DF;
+    text-style: bold;
+}
+
+HeaderSubtitle {
+    color: #A5AAA1;
+}
+
+Footer {
+    background: #292D2A;
+    color: #A5AAA1;
+    border-top: solid #414640;
+}
+
+Footer > .footer--key {
+    background: #303530;
+    color: #B8A77A;
+    text-style: bold;
+}
+
+Footer > .footer--description {
+    color: #A5AAA1;
+}
+
+/* Terminal Tab Strip Navigation */
+#nav-bar {
+    height: 2;
+    background: #292D2A;
+    border-bottom: solid #414640;
+    padding: 0 1;
+    align: left middle;
+}
+
+.nav-btn {
+    height: 1;
+    min-width: 10;
+    margin-right: 1;
+    padding: 0 1;
+    background: #292D2A;
+    color: #A5AAA1;
+    border: none;
+}
+
+.nav-btn:hover {
+    background: #303530;
+    color: #E8E8DF;
+}
+
+.nav-btn.-active {
+    background: #303530;
+    color: #B8A77A;
+    text-style: bold;
+    border-bottom: solid #B8A77A;
+}
+
+#status-banner {
+    height: 1;
+    padding: 0 2;
+    background: #202321;
+    color: #A5AAA1;
+    border-bottom: solid #414640;
+}
+
+#status-banner.-error {
+    background: #362624;
+    color: #C77D70;
+    text-style: bold;
+}
+
+/* Compact Metric Strip (No repetitive bordered boxes) */
+#kpi-strip {
+    height: auto;
+    background: #292D2A;
+    border-bottom: solid #414640;
+    padding: 1 2;
+}
+
+.kpi-group-row {
+    layout: grid;
+    grid-size: 4 1;
+    grid-gutter: 0 2;
+    height: 2;
+}
+
+.kpi-group-divider {
+    height: 1;
+    border-bottom: solid #414640;
+    margin-bottom: 1;
+}
+
+.kpi-cell {
+    height: 2;
+    color: #E8E8DF;
+    padding: 0;
+}
+
+/* Section Headers & Content Blocks (Subtle separators instead of boxes) */
+.section-block {
+    padding: 1 2 0 2;
+    height: auto;
+}
+
+.section-header {
+    color: #B8A77A;
+    text-style: bold;
+    border-bottom: solid #414640;
+    padding-bottom: 0;
+    margin-bottom: 1;
+    width: 100%;
+}
+
+.section-body {
+    background: #202321;
+    color: #E8E8DF;
+    padding: 0 0 1 0;
+    height: auto;
+}
+
+.section-title {
+    color: #B8A77A;
+    text-style: bold;
+    padding: 1 2 0 2;
+}
+
+/* Controls: Inputs, Selects, Buttons */
+Button {
+    background: #303530;
+    color: #E8E8DF;
+    border: solid #414640;
+    height: 3;
+}
+
+Button:hover {
+    background: #393F39;
+    border: solid #B8A77A;
+}
+
+Button:focus {
+    text-style: bold;
+    border: solid #B8A77A;
+}
+
+Button.-primary {
+    background: #303530;
+    color: #B8A77A;
+    border: solid #B8A77A;
+    text-style: bold;
+}
+
+Button.-primary:hover {
+    background: #3B403A;
+}
+
+Input {
+    background: #292D2A;
+    color: #E8E8DF;
+    border: solid #414640;
+}
+
+Input:focus {
+    border: solid #B8A77A;
+}
+
+Select > SelectCurrent {
+    background: #292D2A;
+    color: #E8E8DF;
+    border: solid #414640;
+}
+
+Select:focus > SelectCurrent {
+    border: solid #B8A77A;
+}
+
+SelectOverlay {
+    background: #303530;
+    color: #E8E8DF;
+    border: solid #414640;
+}
+
+.filter-bar {
+    height: 3;
+    padding: 0 2;
+    margin-top: 1;
+    align: left middle;
+}
+
+.filter-input {
+    width: 24;
+    margin-right: 1;
+}
+
+.filter-select {
+    width: 22;
+    margin-right: 1;
+}
+
+/* Tables */
+DataTable {
+    margin: 1 2;
+    height: 1fr;
+    border: solid #414640;
+    background: #202321;
+    color: #E8E8DF;
+}
+
+DataTable > .datatable--header {
+    background: #292D2A;
+    color: #A5AAA1;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: #303530;
+    color: #B8A77A;
+    text-style: bold;
+}
+
+DataTable > .datatable--hover {
+    background: #292D2A;
+}
+
+DataTable > .datatable--even-row {
+    background: #202321;
+}
+
+DataTable > .datatable--odd-row {
+    background: #242825;
+}
+
+/* Configuration Screen */
+.config-panel {
+    background: #292D2A;
+    border-bottom: solid #414640;
+    padding: 1 2;
+    height: auto;
+}
+
+.form-row {
+    height: 3;
+    margin-bottom: 1;
+    align: left middle;
+}
+
+.form-label {
+    width: 18;
+    color: #A5AAA1;
+}
+
+.form-field {
+    width: 1fr;
+    margin-right: 1;
+}
+
+.action-btn {
+    margin-right: 1;
+}
+
+#config-feedback {
+    color: #A5AAA1;
+    height: auto;
+}
+
+/* Server Details Modal */
+#details-modal {
+    align: center middle;
+    background: rgba(20, 22, 20, 0.78);
+}
+
+#details-card {
+    width: 92%;
+    height: 86%;
+    background: #292D2A;
+    border: solid #414640;
+    padding: 1 2;
+}
+
+#details-summary {
+    background: #202321;
+    border: solid #414640;
+    padding: 1;
+    margin-bottom: 1;
+    color: #E8E8DF;
+}
+
+.sim-banner {
+    height: 1;
+    padding: 0 2;
+    background: #363022;
+    color: #C5A36A;
+    text-style: bold;
+    border-bottom: solid #414640;
+}
+
+.small-input {
+    width: 14;
+    margin-right: 1;
+}
+
+#explain-card {
+    width: 82%;
+    height: auto;
+    max-height: 85%;
+    background: #292D2A;
+    border: solid #414640;
+    padding: 1 2;
+}
+
+#explain-body {
+    background: #202321;
+    border: solid #414640;
+    padding: 1 2;
+    margin: 1 0;
+    color: #E8E8DF;
+}
+
+/* Help View */
+.help-box {
+    margin: 1 2;
+    padding: 1 2;
+    background: #292D2A;
+    border: solid #414640;
+    color: #E8E8DF;
+    height: 1fr;
+    overflow-y: auto;
+}
