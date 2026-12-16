@@ -336,4 +336,4 @@ pytest -v tests/test_tui.py tests/test_gui.py
   - PDF report generation requires `fpdf2` (included in `requirements.txt`); CSV and JSON exports use only Python's standard library.
   - Designed for offline daily snapshot CSV analysis and interview/demo simulation rather than live SSH/daemon polling.
 - **AI Usage Disclosure**:
-  - AI coding assistance was used during architecture planning, boilerplate generation, TUI/GUI layout implementation, documentation, and automated test expansion. All rule semantics, formulas, outputs, and interfaces were verified by running the full `pytest` suite (`73 passed`) and executing the CLI, TUI, and GUI directly
+  - AI coding assistance was used during architecture planning, boilerplate generation, TUI/GUI layout implementation, documentation, and automated test expansion. All rule semantics, formulas, outputs, and interfaces were verified by running the full `pytest` suite (`73 passed`) and executing the CLI, TUI, and GUI directly.
